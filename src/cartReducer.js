@@ -7,7 +7,7 @@ const intialState = {
   // ],
   total: 0,
 };
-import { ADD_TO_CART, REMOVE_FROM_CART, CALCULATE_TOTAL } from "./store";
+import { ADD_TO_CART, REMOVE_FROM_CART, CALCULATE_TOTAL } from "./store.js";
 
 const cartReducer = (state = intialState, action) => {
   switch (action.type) {

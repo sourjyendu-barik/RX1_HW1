@@ -1,6 +1,7 @@
 import { createStore } from "redux";
-import cartReducer from "./cartReducer";
-import { addToCart, removeFromCart, calculateTotal } from "./store";
+import cartReducer from "./cartReducer.js";
+import { addToCart, removeFromCart, calculateTotal } from "./store.js";
+import "./style.css";
 const store = createStore(cartReducer);
 const products = [
   { id: 1, name: "Product A", price: 10 },
